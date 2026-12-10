@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.31 — 2026-12-10
+
+Stability and fine-tuning update for the existing touch controls.
+
+### Improvements
+
+- Improved Build Preview activation when selecting flat rides, shops and stalls, reducing reliance on activation timing.
+- Preserved existing touch preview, Lock/Unlock and Place workflows.
+
+### Bug fixes
+
+- Fixed Build Preview not reactivating after removing a previously placed flat ride, shop or stall.
+- Fixed Build Preview not reactivating after removing the final track piece of a custom-built ride.
+
+The maintainer successfully tested the updated build on Android. The versioned release ZIP contains the updated plugin.
+
 ## 1.0.27 — 2026-12-08
 
 First public release candidate promoted for publication following an initial Android in-game smoke test.
