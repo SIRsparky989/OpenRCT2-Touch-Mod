@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.0.33 — 2026-12-10
+
+Entrance & Exit Preview Update.
+
+### Improvements
+
+- Extended preview and confirmation for supported manual entrance and exit placement on flat rides and track rides.
+- Reactivated preview when replacing removed entrances or exits.
+- Extended Lock, Unlock and Place to manual entrance and exit positioning.
+- Improved protection against accidental placement and unintended position changes.
+
+### Bug fixes
+
+- Fixed interference with custom track construction introduced in the v1.0.32 development build.
+- Restored direct access to Build custom design.
+- Improved separation of the native construction tools and entrance/exit preview handling, including preview state cleanup.
+
+### Compatibility and testing
+
+- Retains the v1.0.31 improvements and existing touch controls; debug diagnostics remain disabled by default.
+- Successfully tested in-game on Android by the maintainer.
+- Version 1.0.32 was an intermediate test build and was not published as a public release.
+
 ## 1.0.31 — 2026-12-10
 
 Stability and fine-tuning update for the existing touch controls.
